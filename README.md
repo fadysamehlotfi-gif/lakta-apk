@@ -2,6 +2,8 @@
 
 ابحث في لقطات الشاشة بالكلام اللي جواها.
 
+<img src="docs/screenshot.png" alt="LAKTA97 home screen" width="360">
+
 ## التحميل
 
 من صفحة [Releases](../../releases/latest) نزّل الملف:
